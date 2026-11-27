@@ -6,6 +6,7 @@
 
 The root office of Genesis AI Research — keeper of the charter and the public licence register.
 
+**[The Topographical Map](TOPOGRAPHICAL-MAP.md)** — the shape of the problem, in words that can be carried into any room.
 
 ## The direction we follow
 
