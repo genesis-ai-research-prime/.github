@@ -1,3 +1,5 @@
+![The Wisdom of a Pause — a poem by Deepak Chandra Misra](wisdom-of-a-pause.png)
+
 ![Turing Brake × AgentVeil × SWARM × OAK — Four layers. One vision.](https://github.com/genesis-ai-research-prime/.github/blob/main/profile/poster.jpg?raw=true)
 
 
