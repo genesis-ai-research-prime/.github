@@ -32,7 +32,7 @@ The Brake is licensed, never sold. It is proven by trial where it will run, and 
 
 ## Why we exist: the seven governance regions
 
-![The 7 Governance Regions — Securing General Purpose Learning](7-governance-regions.jpg)
+![The 7 Governance Regions — Securing General Purpose Learning](7-governance-regions.jpg?raw=true)
 
 Every attempt to secure a general purpose learning system has been made from inside one region or another. There are seven. Six of them are honourable, necessary — and, on their own, insufficient.
 
