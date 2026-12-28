@@ -1,6 +1,6 @@
 ![The Wisdom of a Pause — a poem by Deepak Chandra Misra](https://github.com/genesis-ai-research-prime/.github/blob/main/profile/wisdom-of-a-pause.png?raw=true)
 
-![Turing Brake × AgentVeil × SWARM × OAK — Four layers. One vision.](https://github.com/genesis-ai-research-prime/.github/blob/main/profile/poster.jpg?raw=true)
+![Turing Brake × AgentVeil × SWARM × OAK — Four layers. One vision.](https://github.com/genesis-ai-research-prime/.github/blobmain/profile/poster.jpg?raw=true)
 
 
 # Genesis AI Research Prime
@@ -10,7 +10,7 @@ The root office of Genesis AI Research — keeper of the charter and the public 
 
 ## The 7 Governance Regions
 
-![The 7 Governance Regions — Region 7, the Turing Brake, at the centre](seven-governance-regions.jpg)
+![The 7 Governance Regions — Region 7, the Turing Brake, at the centre](https://raw.githubusercontent.com/genesis-ai-research-prime/.github/main/profile/seven-governance-regions.jpg)
 
 Everyone else works in Regions 1 to 6. Expert systems, learning systems,
 hardware containment, deterministic interlocks, hardware-aware clamping,
