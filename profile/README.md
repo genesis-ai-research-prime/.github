@@ -8,6 +8,15 @@
 
 The root office of Genesis AI Research — keeper of the charter and the public licence register.
 
+## The 7 Governance Regions
+
+![The 7 Governance Regions — Region 7, the Turing Brake, at the centre](seven-governance-regions.jpg)
+
+Everyone else works in Regions 1 to 6. Expert systems, learning systems,
+hardware containment, deterministic interlocks, hardware-aware clamping,
+neuro-symbolic wrappers. Genesis works in Region 7, where all three meet:
+the Turing Brake, high-assurance autonomy, a Layer-0 interlock at execution.
+
 **[The Topographical Map](TOPOGRAPHICAL-MAP.md)** — the shape of the problem, in words that can be carried into any room.
 
 ## The direction we follow
